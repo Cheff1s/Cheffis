@@ -15,7 +15,7 @@
 
 - 🎮 Interactive Frontend — WebGL, GSAP, shaders, and Three.js experiences \
 \
-![Three.js](https://skillicons.dev/icons?i=threejs)&nbsp;
+![Three.js](https://img.shields.io/badge/Three.js-000?style=for-the-badge&logo=threedotjs&logoColor=fff)&nbsp;
 ![WebGL](https://img.shields.io/badge/WebGL-05122A?style=for-the-badge&logo=webgl&logoColor=fff)&nbsp;
 ![GSAP](https://img.shields.io/badge/GSAP-171817?style=for-the-badge&logo=greensock&logoColor=11e54e)&nbsp;
 
