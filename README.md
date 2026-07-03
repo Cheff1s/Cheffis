@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://res.cloudinary.com/dvofxat7x/image/upload/v1745905076/Lenai%20Studios/banner_yexnpr.jpg"/>
+<img width="100%" src="s"/>
 </div>
 
 <div align="center">
@@ -7,7 +7,7 @@
 </div>
 <br/>
 <div align="center">
-<img width="20%" src="https://res.cloudinary.com/dvofxat7x/image/upload/v1745910067/Lenai%20Studios/bg-7_cudz9g.gif"/>
+<img width="20%" src="s"/>
 </div>
 <br/>
 
@@ -134,3 +134,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
